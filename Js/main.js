@@ -42,10 +42,3 @@ document.querySelectorAll(".popup-trigger, .nav-button, .btn-explore, .btn-quote
   });
 });
 
- if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    showPopup("Thanks! Your form was submitted.");
-    contactForm.reset();
-  });
-};

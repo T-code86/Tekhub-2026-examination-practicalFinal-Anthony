@@ -753,19 +753,7 @@ textarea {
         margin-left: 0;
     }
 
-    .figure {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    .stat-fig h3 {
-        font-size: 1.2rem;
-    }
-
-    .stat-fig p {
-        font-size: .8rem;
-    }
+    
 
     .hero-image img {
         min-height: 0;
