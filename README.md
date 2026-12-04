@@ -6,4 +6,4 @@
 # my project structure header, main, sections, and footer.
 
 
-# practical project report: 
+# practical project report: due to time i was not able to finish my project structure i was able to build home page, header, collection section and subsection 

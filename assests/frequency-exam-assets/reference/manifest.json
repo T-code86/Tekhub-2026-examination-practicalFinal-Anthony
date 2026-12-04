@@ -1,0 +1,545 @@
+{
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "raster_assets": [
+    {
+      "file": "images/hero/hero.png",
+      "source_bbox_px": [
+        436,
+        45,
+        941,
+        356
+      ],
+      "dimensions_px": [
+        505,
+        311
+      ],
+      "method": "direct crop with localized inpainting of overlapping orange headline at left edge; original crop also provided"
+    },
+    {
+      "file": "images/categories/headphones.png",
+      "source_bbox_px": [
+        38,
+        437,
+        247,
+        553
+      ],
+      "dimensions_px": [
+        209,
+        116
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/categories/earbuds.png",
+      "source_bbox_px": [
+        259,
+        437,
+        466,
+        553
+      ],
+      "dimensions_px": [
+        207,
+        116
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/categories/wireless-speakers.png",
+      "source_bbox_px": [
+        478,
+        437,
+        686,
+        553
+      ],
+      "dimensions_px": [
+        208,
+        116
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/categories/accessories.png",
+      "source_bbox_px": [
+        698,
+        437,
+        907,
+        553
+      ],
+      "dimensions_px": [
+        209,
+        116
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/spotlight/studio-pro.png",
+      "source_bbox_px": [
+        0,
+        623,
+        473,
+        974
+      ],
+      "dimensions_px": [
+        473,
+        351
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/lifestyle/listener.png",
+      "source_bbox_px": [
+        0,
+        976,
+        486,
+        1132
+      ],
+      "dimensions_px": [
+        486,
+        156
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/testimonials/millicent-doe.png",
+      "source_bbox_px": [
+        63,
+        1415,
+        103,
+        1455
+      ],
+      "dimensions_px": [
+        40,
+        40
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/testimonials/julia-parker.png",
+      "source_bbox_px": [
+        358,
+        1415,
+        399,
+        1455
+      ],
+      "dimensions_px": [
+        41,
+        40
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "images/testimonials/tyler-anthony.png",
+      "source_bbox_px": [
+        659,
+        1415,
+        700,
+        1455
+      ],
+      "dimensions_px": [
+        41,
+        40
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "branding/logo-reference.png",
+      "source_bbox_px": [
+        41,
+        5,
+        212,
+        34
+      ],
+      "dimensions_px": [
+        171,
+        29
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "branding/footer-logo-reference.png",
+      "source_bbox_px": [
+        29,
+        1552,
+        163,
+        1577
+      ],
+      "dimensions_px": [
+        134,
+        25
+      ],
+      "method": "direct raster crop"
+    },
+    {
+      "file": "icons/raster-reference/brand-waveform.png",
+      "source_bbox_px": [
+        42,
+        5,
+        70,
+        32
+      ],
+      "dimensions_px": [
+        28,
+        27
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/cart.png",
+      "source_bbox_px": [
+        793,
+        5,
+        826,
+        32
+      ],
+      "dimensions_px": [
+        33,
+        27
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/hero-stars.png",
+      "source_bbox_px": [
+        58,
+        217,
+        130,
+        234
+      ],
+      "dimensions_px": [
+        72,
+        17
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/hero-play.png",
+      "source_bbox_px": [
+        201,
+        293,
+        216,
+        309
+      ],
+      "dimensions_px": [
+        15,
+        16
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/category-arrow.png",
+      "source_bbox_px": [
+        210,
+        556,
+        238,
+        584
+      ],
+      "dimensions_px": [
+        28,
+        28
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/drivers.png",
+      "source_bbox_px": [
+        484,
+        762,
+        512,
+        787
+      ],
+      "dimensions_px": [
+        28,
+        25
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/noise-spec.png",
+      "source_bbox_px": [
+        606,
+        762,
+        635,
+        787
+      ],
+      "dimensions_px": [
+        29,
+        25
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/battery-spec.png",
+      "source_bbox_px": [
+        726,
+        762,
+        754,
+        787
+      ],
+      "dimensions_px": [
+        28,
+        25
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/layers.png",
+      "source_bbox_px": [
+        837,
+        762,
+        862,
+        787
+      ],
+      "dimensions_px": [
+        25,
+        25
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/noise-feature.png",
+      "source_bbox_px": [
+        527,
+        1012,
+        561,
+        1036
+      ],
+      "dimensions_px": [
+        34,
+        24
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/battery-feature.png",
+      "source_bbox_px": [
+        743,
+        1013,
+        776,
+        1036
+      ],
+      "dimensions_px": [
+        33,
+        23
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/spatial-feature.png",
+      "source_bbox_px": [
+        526,
+        1129,
+        560,
+        1158
+      ],
+      "dimensions_px": [
+        34,
+        29
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/charging-feature.png",
+      "source_bbox_px": [
+        745,
+        1128,
+        764,
+        1154
+      ],
+      "dimensions_px": [
+        19,
+        26
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/verified.png",
+      "source_bbox_px": [
+        193,
+        1420,
+        208,
+        1436
+      ],
+      "dimensions_px": [
+        15,
+        16
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/newsletter-mail.png",
+      "source_bbox_px": [
+        50,
+        1491,
+        78,
+        1515
+      ],
+      "dimensions_px": [
+        28,
+        24
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/footer-mail.png",
+      "source_bbox_px": [
+        590,
+        1570,
+        603,
+        1583
+      ],
+      "dimensions_px": [
+        13,
+        13
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/footer-phone.png",
+      "source_bbox_px": [
+        590,
+        1584,
+        603,
+        1598
+      ],
+      "dimensions_px": [
+        13,
+        14
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/footer-location.png",
+      "source_bbox_px": [
+        590,
+        1599,
+        603,
+        1613
+      ],
+      "dimensions_px": [
+        13,
+        14
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/instagram.png",
+      "source_bbox_px": [
+        787,
+        1571,
+        813,
+        1597
+      ],
+      "dimensions_px": [
+        26,
+        26
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/x-social.png",
+      "source_bbox_px": [
+        821,
+        1571,
+        847,
+        1597
+      ],
+      "dimensions_px": [
+        26,
+        26
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/youtube.png",
+      "source_bbox_px": [
+        854,
+        1571,
+        880,
+        1597
+      ],
+      "dimensions_px": [
+        26,
+        26
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    },
+    {
+      "file": "icons/raster-reference/tiktok.png",
+      "source_bbox_px": [
+        887,
+        1571,
+        914,
+        1597
+      ],
+      "dimensions_px": [
+        27,
+        26
+      ],
+      "method": "direct raster crop; may include adjacent pixels"
+    }
+  ],
+  "svg_icons": [
+    "waveform",
+    "cart",
+    "arrow-right",
+    "arrow-circle",
+    "play",
+    "star",
+    "noise-cancellation",
+    "dynamic-drivers",
+    "battery",
+    "layers",
+    "spatial-audio",
+    "fast-charging",
+    "verified",
+    "mail",
+    "phone",
+    "location",
+    "instagram",
+    "x-social",
+    "youtube",
+    "tiktok",
+    "cart-badge"
+  ],
+  "sections": [
+    {
+      "name": "Header and hero",
+      "y_px": [
+        0,
+        357
+      ]
+    },
+    {
+      "name": "Categories",
+      "y_px": [
+        357,
+        622
+      ]
+    },
+    {
+      "name": "Spotlight",
+      "y_px": [
+        622,
+        976
+      ]
+    },
+    {
+      "name": "Lifestyle",
+      "y_px": [
+        976,
+        1273
+      ]
+    },
+    {
+      "name": "Social proof and footer",
+      "y_px": [
+        1273,
+        1672
+      ]
+    }
+  ],
+  "note": "Bounding boxes are positions in reference/full-page.png. hero.png and listener.png were later replaced with larger, cleaner versions of the same photos, so their pixel sizes differ from dimensions_px."
+}
